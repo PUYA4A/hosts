@@ -15,3 +15,4 @@ ip="$2"
 dns="$3"
 
 verificare "$name" "$ip" "$dns"
+echo "Mihaescu Mihai-Vlad"
